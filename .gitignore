@@ -1,0 +1,13 @@
+.env
+venv/
+bot.log
+.DS_Store
+__pycache__/
+*.pyc
+AGENTS.md
+
+# local agent files
+.agents/
+skills-lock.json
+.mypy_cache/
+.ruff_cache/
